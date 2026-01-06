@@ -1,0 +1,20 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.wid{
+    width: 100%
+
+}
+
+.portfilo {
+    padding: 2rem;
+    border: 1px solid rgb(255, 3, 3);
+}
+.portfilo img{
+    width: 30%;
+}
